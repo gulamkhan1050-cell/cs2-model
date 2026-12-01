@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-28",
+ "as_of": "2026-12-01",
  "settings": {
   "K_TEAM": 32.0,
   "K_PLAYER": 20.0,
@@ -15,15 +15,15 @@
  "changed": false,
  "tested": 27,
  "holdout": {
-  "games": 2248,
-  "logloss_previous": 0.6497,
-  "logloss_chosen": 0.6499,
-  "accuracy_previous": 0.6077,
-  "accuracy_chosen": 0.6077
+  "games": 2269,
+  "logloss_previous": 0.6512,
+  "logloss_chosen": 0.651,
+  "accuracy_previous": 0.6051,
+  "accuracy_chosen": 0.6051
  },
  "last_week": {
-  "games": 337,
-  "accuracy_previous": 0.6053,
-  "accuracy_chosen": 0.6053
+  "games": 328,
+  "accuracy_previous": 0.6189,
+  "accuracy_chosen": 0.6189
  }
 }
