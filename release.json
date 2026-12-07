@@ -1,8 +1,17 @@
 {
- "version": "2.8",
- "date": "2026-12-04",
- "commit": "6d658a6e2edc5bec5031ee0c71393af4ba58a139",
+ "version": "2.9",
+ "date": "2026-12-07",
+ "commit": "414e0ba8a6ac7278ab7defa20a56c0b7bd45c634",
  "history": [
+  {
+   "version": "2.9",
+   "date": "2026-12-07",
+   "notes": [
+    "Model settings re-checked on the newest 9472 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 714 maps/games, 59.9% picked right",
+    "Data: 21,942 matches, 1250 teams, holdout accuracy 61.2% per map"
+   ]
+  },
   {
    "version": "2.8",
    "date": "2026-12-04",
