@@ -1,8 +1,17 @@
 {
- "version": "2.9",
- "date": "2026-12-07",
- "commit": "414e0ba8a6ac7278ab7defa20a56c0b7bd45c634",
+ "version": "3.0",
+ "date": "2026-12-10",
+ "commit": "8640c65fb8cfdbba9589a652d295716d46e84cf4",
  "history": [
+  {
+   "version": "3.0",
+   "date": "2026-12-10",
+   "notes": [
+    "Model settings re-checked on the newest 9478 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 642 maps/games, 59.4% picked right",
+    "Data: 21,950 matches, 1248 teams, holdout accuracy 61.3% per map"
+   ]
+  },
   {
    "version": "2.9",
    "date": "2026-12-07",
@@ -180,13 +189,6 @@
     "Each grade says whether it agrees with this model, and the A / B won-lost record is shown above the matches",
     "Retune every 3 days: every 3 days the team K, player K, ridge strength and the per-map cap are re-checked against the newest results; settings change only when clearly better",
     "Offline: the app opens the last version it saw, or the copy built into the APK"
-   ]
-  },
-  {
-   "version": "1.0",
-   "date": "2026-09-25",
-   "notes": [
-    "First version: model predictions, Polymarket prices, rosters and the scoreboard"
    ]
   }
  ]
