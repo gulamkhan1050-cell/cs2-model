@@ -1,8 +1,17 @@
 {
- "version": "3.1",
- "date": "2026-12-13",
- "commit": "8441b09bf0636704f580401b96d8bc7820c5bc50",
+ "version": "3.2",
+ "date": "2026-12-16",
+ "commit": "45936b8bbb94fe1ffddd0f50be5056fe01e9c865",
  "history": [
+  {
+   "version": "3.2",
+   "date": "2026-12-16",
+   "notes": [
+    "Model settings re-checked on the newest 9484 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 368 maps/games, 66.3% picked right",
+    "Data: 21,989 matches, 1274 teams, holdout accuracy 61.5% per map"
+   ]
+  },
   {
    "version": "3.1",
    "date": "2026-12-13",
@@ -175,18 +184,6 @@
     "Model settings re-checked on the newest 6430 games (27 combinations): the current ones are still the best",
     "Last 7 days: 815 maps/games, 59.5% picked right",
     "Data: 14,929 matches, 1183 teams, holdout accuracy 62.8% per map"
-   ]
-  },
-  {
-   "version": "1.2",
-   "date": "2026-10-19",
-   "notes": [
-    "Model settings re-checked on the newest 6427 games (27 combinations): the current ones are still the best",
-    "Last 7 days: 600 maps/games, 62.0% picked right",
-    "Data: 14,921 matches, 1193 teams, holdout accuracy 62.9% per map",
-    "Fix: Other games retune every 3 days with their own settings (tune_<game>.json), not CS2's",
-    "Fix: Other games: pick the game from the schedule that fired, not the clock (late runs skipped Valorant, R6 and Overwatch)",
-    "Fix: Release every 3 days instead of weekly"
    ]
   }
  ]
