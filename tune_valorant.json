@@ -15,15 +15,15 @@
  "changed": false,
  "tested": 27,
  "holdout": {
-  "games": 2305,
-  "logloss_previous": 0.6534,
-  "logloss_chosen": 0.6535,
-  "accuracy_previous": 0.6078,
-  "accuracy_chosen": 0.6078
+  "games": 2306,
+  "logloss_previous": 0.653,
+  "logloss_chosen": 0.6531,
+  "accuracy_previous": 0.6093,
+  "accuracy_chosen": 0.6093
  },
  "last_week": {
-  "games": 131,
-  "accuracy_previous": 0.6489,
-  "accuracy_chosen": 0.6489
+  "games": 133,
+  "accuracy_previous": 0.6617,
+  "accuracy_chosen": 0.6617
  }
 }
