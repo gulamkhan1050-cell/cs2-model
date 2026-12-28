@@ -1,8 +1,17 @@
 {
- "version": "3.5",
- "date": "2026-12-25",
- "commit": "efcbcbf27a7f4c1465d99438595d883c1575157d",
+ "version": "3.6",
+ "date": "2026-12-28",
+ "commit": "8fa457085c7851eda9703bfe83a3b39f82bb1ec0",
  "history": [
+  {
+   "version": "3.6",
+   "date": "2026-12-28",
+   "notes": [
+    "Model settings re-checked on the newest 9530 games (27 combinations): the current ones are still the best",
+    "Last 7 days: 171 maps/games, 62.0% picked right",
+    "Data: 22,112 matches, 1279 teams, holdout accuracy 61.6% per map"
+   ]
+  },
   {
    "version": "3.5",
    "date": "2026-12-25",
@@ -173,17 +182,6 @@
     "Model settings re-checked on the newest 9347 games (27 combinations): the current ones are still the best",
     "Last 7 days: 688 maps/games, 61.3% picked right",
     "Data: 21,728 matches, 1252 teams, holdout accuracy 62.5% per map"
-   ]
-  },
-  {
-   "version": "1.6",
-   "date": "2026-10-31",
-   "notes": [
-    "Model settings re-checked on the newest 9339 games (27 combinations): the current ones are still the best",
-    "Last 7 days: 689 maps/games, 62.8% picked right",
-    "Data: 21,720 matches, 1253 teams, holdout accuracy 62.6% per map",
-    "Fix: tune.py: fix the --demo option hidden behind a comment (broke the retune)",
-    "Fix: Data check every run: month by month against PandaScore's totals, any missing matches (old or new) downloaded again; failed lineups retried; 18 months of history"
    ]
   }
  ]
